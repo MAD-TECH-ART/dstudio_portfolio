@@ -1,0 +1,13 @@
+<svg width="260" height="260" viewBox="0 0 260 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="avatarGlow" cx="0.5" cy="0.5" r="0.75">
+      <stop offset="0%" stop-color="#08f7a7" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#08f7a7" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="260" height="260" rx="48" fill="#08101c" />
+  <circle cx="130" cy="130" r="110" fill="url(#avatarGlow)" />
+  <circle cx="130" cy="102" r="40" fill="#122536" />
+  <path d="M90 182C90 150 112 132 130 132C148 132 170 150 170 182V190H90V182Z" fill="#122536" />
+  <path d="M84 160C84 142 96 132 112 132H148C164 132 176 142 176 160" stroke="#0df7b0" stroke-width="8" stroke-linecap="round"/>
+</svg>
